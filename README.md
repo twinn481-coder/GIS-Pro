@@ -2,7 +2,7 @@
 
 Website hướng dẫn GIS/BIM theo từng bước, gồm OCR chạy trong trình duyệt và trợ lý chat GIS/BIM dùng OpenAI API. Mapsteps **không tạo ảnh AI**.
 
-Bản tiếng Trung phồn thể nằm tại `zh-tw/index.html`; giáo trình tương ứng ở `zh-tw/tutorials.html`. Truy cập qua đường dẫn `/zh-tw/`. Khung chat của bản này yêu cầu server chat dùng `locale: "zh-TW"` và trả lời bằng繁體中文.
+Bản tiếng Trung phồn thể và thư viện cũng có file ở thư mục gốc: `zh-tw.html` và `zh-tw-tutorials.html`. Hai nút ngôn ngữ chuyển qua lại trong cùng website; bản thư mục `/zh-tw/` vẫn được giữ để tương thích.
 
 ## Đưa mã nguồn lên GitHub
 
